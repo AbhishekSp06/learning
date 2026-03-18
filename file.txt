@@ -1,5 +1,9 @@
+<<<<<<< HEAD
 name
 how are you 
 hey dude
 second detail
 
+=======
+names hi how are you going to home 
+>>>>>>> second
