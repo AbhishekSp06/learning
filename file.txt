@@ -1,2 +1,6 @@
+<<<<<<< HEAD
 names hi how are you going to home 
+=======
+names hi how are you going to home
+>>>>>>> main
 hi.
